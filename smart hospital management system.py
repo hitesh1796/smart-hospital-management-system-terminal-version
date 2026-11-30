@@ -298,31 +298,3 @@ while True:
 
     if choice == "10":
         break
-
-
-
-
-# patient1 = patient("hitesh",20,34567,143,"dengue","A+")
-# doctor1 = doctor("german", 49, 987654,"D101", "Cardiologist", 500)
-# appointment1 = appointment("A101",patient1,doctor1,"2026-11-25","9:00")
-
-# room1.admit_patient(patient1)
-# print(room1.is_available)
-
-# room1.discharge_patient()
-# print(room1.is_available)
-
-# bill1 = billing(1201,patient1,500,2000,2500)
-# print("total bill =", bill1.total_bill)
-# bill1.make_payment()
-# print("Updated Status:",bill1.payment_status)
-
-# hospital.add_patient(patient1)
-# hospital.add_doctor(doctor1)
-# hospital.book_appointment(appointment1)
-
-# hospital.generate_bill(bill1)
-
-# hospital.show_patients()
-# hospital.show_doctors()
-# hospital.show_appointments()
